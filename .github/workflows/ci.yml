@@ -5,4 +5,4 @@ jobs:
     runs-on: ubuntu-latest
     environment: staging
     steps:
-      - run: echo "ok"
+      - run: echo "exit 1"
